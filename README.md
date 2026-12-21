@@ -49,12 +49,12 @@ npm config set registry https://registry.npmmirror.com
 | Route | Purpose | Status |
 |-------|---------|--------|
 | `/` | Landing (overview) | ✅ Stage 0 |
-| `/blocks` | Block list | 🔴 planned |
+| `/blocks` | Block list (mock) | ✅ Stage 0 |
+| `/tx/[hash]` | Transaction detail (19 fields, mock) | ✅ Stage 0 |
+| `/name/[name]` | @name registry lookup (mock) | ✅ Stage 0 |
+| `/nft/[id]` | NFT QC-721 with provenance (mock) | ✅ Stage 0 |
+| `/formal` | Live I1-I8 status (static) | ✅ Stage 0 |
 | `/blocks/[number]` | Block detail | 🔴 planned |
-| `/tx/[hash]` | Transaction detail | 🔴 planned |
-| `/name/[name]` | @name registry lookup | 🔴 planned |
-| `/nft/[id]` | NFT (QC-721) detail | 🔴 planned |
-| `/formal` | Live I1-I8 status | 🔴 planned |
 
 ## Stage 2+ roadmap
 
@@ -77,3 +77,4 @@ npm config set registry https://registry.npmmirror.com
 ## License
 
 MIT (to be added at testnet stage).
+
