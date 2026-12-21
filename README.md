@@ -54,7 +54,7 @@ npm config set registry https://registry.npmmirror.com
 | `/name/[name]` | @name registry lookup (mock) | ✅ Stage 0 |
 | `/nft/[id]` | NFT QC-721 with provenance (mock) | ✅ Stage 0 |
 | `/formal` | Live I1-I8 status (static) | ✅ Stage 0 |
-| `/blocks/[number]` | Block detail | 🔴 planned |
+| `/blocks/[number]` | Block detail (mock) | ✅ Stage 0 |
 
 ## Stage 2+ roadmap
 
@@ -77,4 +77,5 @@ npm config set registry https://registry.npmmirror.com
 ## License
 
 MIT (to be added at testnet stage).
+
 

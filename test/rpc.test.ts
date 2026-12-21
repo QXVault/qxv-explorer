@@ -37,3 +37,14 @@ describe("rpc", () => {
     expect(typeof rpcUrl()).toBe("string");
   });
 });
+
+import { getBlock } from "../src/lib/rpc";
+
+describe("getBlock", () => {
+  it("returns block detail with txs", async () => {
+    const b = await getBlock(100);
+    expect(b.number).toBe(100);
+    expect(b.finalized).toBe(true);
+    expect(b.txs.length).toBeGreaterThan(0);
+  });
+});

@@ -48,3 +48,25 @@ export async function getFormalStatus(): Promise<FormalStatus[]> {
 export function rpcUrl(): string {
   return RPC_URL;
 }
+
+export interface BlockDetail {
+  number: number;
+  hash: string;
+  parent_hash: string;
+  timestamp: number;
+  finalized: boolean;
+  txs: string[];
+  stark_proof: string;
+}
+
+export async function getBlock(number: number): Promise<BlockDetail> {
+  return {
+    number,
+    hash: "0xabc...100",
+    parent_hash: "0xabc...099",
+    timestamp: 1700000000,
+    finalized: true,
+    txs: ["0xdead", "0xbeef", "0xcafe"],
+    stark_proof: "0x...",
+  };
+}
